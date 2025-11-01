@@ -36,4 +36,5 @@ else:
 
 
 
- st.write("Brüt:",brut,"Vergi:",vergi,"Net:",brut-vergi,"Ort Ay"(brut-vergi)/12)
+
+ st.write("Brüt:",brut,"Vergi:",vergi,"Net:",brut-vergi,"Ort Ay",(brut-vergi)/12)
